@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login or Sign Up - Anonymous Feedback</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card auth-card">
+            <div class="header-with-back">
+                <button class="back-btn" onclick="window.location.href='index.html'">← Back</button>
+                <h1>Welcome</h1>
+            </div>
+            <p class="subtitle">Login or create a new account</p>
+            
+            <!-- Tab Navigation -->
+            <div class="tab-navigation">
+                <button class="tab-btn active" onclick="showTab('login')">Login</button>
+                <button class="tab-btn" onclick="showTab('signup')">Sign Up</button>
+            </div>
+            
+            <!-- Login Form -->
+            <div id="loginTab" class="tab-content active">
+                <form id="loginForm" class="auth-form">
+                    <div class="form-group">
+                        <input 
+                            type="text" 
+                            id="loginUsername" 
+                            placeholder="Username"
+                            required
+                        >
+                    </div>
+                    
+                    <div class="form-group">
+                        <input 
+                            type="password" 
+                            id="loginPassword" 
+                            placeholder="Password"
+                            required
+                        >
+                    </div>
+                    
+                    <div id="loginError" class="error-message" style="display: none;"></div>
+                    
+                    <button type="submit" class="btn-primary">Login</button>
+                </form>
+            </div>
+            
+            <!-- Sign Up Form -->
+            <div id="signupTab" class="tab-content">
+                <form id="signupForm" class="auth-form">
+                    <div class="form-group">
+                        <input 
+                            type="text" 
+                            id="signupName" 
+                            placeholder="Full Name"
+                            required
+                        >
+                    </div>
+                    
+                    <div class="form-group">
+                        <input 
+                            type="email" 
+                            id="signupEmail" 
+                            placeholder="Email Address"
+                            required
+                        >
+                    </div>
+                    
+                    <div class="form-group">
+                        <input 
+                            type="text" 
+                            id="signupUsername" 
+                            placeholder="Username"
+                            required
+                        >
+                    </div>
+                    
+                    <div class="form-group">
+                        <input 
+                            type="password" 
+                            id="signupPassword" 
+                            placeholder="Password (min 6 characters)"
+                            required
+                            minlength="6"
+                        >
+                    </div>
+                    
+                    <div class="form-group">
+                        <input 
+                            type="password" 
+                            id="signupConfirmPassword" 
+                            placeholder="Confirm Password"
+                            required
+                        >
+                    </div>
+                    
+                    <div id="signupError" class="error-message" style="display: none;"></div>
+                    <div id="signupSuccess" class="success-message-inline" style="display: none;"></div>
+                    
+                    <button type="submit" class="btn-primary">Sign Up</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+    <script>
+        initializeAuthPage();
+    </script>
+</body>
+</html>

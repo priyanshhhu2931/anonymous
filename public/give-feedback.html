@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select User - Anonymous Feedback</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header-with-back">
+                <button class="back-btn" onclick="window.location.href='index.html'">← Back</button>
+                <h1>Select a User</h1>
+            </div>
+            <p class="subtitle">Choose someone to give anonymous feedback to</p>
+            
+            <div class="user-list" id="userList">
+                <!-- Users will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+    <script>
+        loadUserList();
+    </script>
+</body>
+</html>

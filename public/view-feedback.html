@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Feedback - Anonymous Feedback</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header-with-back">
+                <button class="back-btn" onclick="logout()">← Logout</button>
+                <h1>Your Feedback</h1>
+            </div>
+            <p class="subtitle">Welcome, <span id="loggedInUser" class="highlight"></span></p>
+            
+            <div id="feedbackContainer" class="feedback-container">
+                <!-- Feedback items will be loaded here -->
+            </div>
+            
+            <div id="noFeedback" class="no-feedback" style="display: none;">
+                <div class="empty-icon">📭</div>
+                <h3>No Feedback Yet</h3>
+                <p>You haven't received any feedback yet. Check back later!</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+    <script>
+        initializeViewFeedback();
+    </script>
+</body>
+</html>

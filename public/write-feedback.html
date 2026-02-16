@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Write Feedback - Anonymous Feedback</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header-with-back">
+                <button class="back-btn" onclick="window.location.href='give-feedback.html'">← Back</button>
+                <h1>Give Feedback</h1>
+            </div>
+            <p class="subtitle">Writing feedback for: <span id="recipientName" class="highlight"></span></p>
+            
+            <form id="feedbackForm" class="feedback-form">
+                <div class="form-group">
+                    <label for="feedbackText">Your Anonymous Feedback</label>
+                    <textarea 
+                        id="feedbackText" 
+                        rows="8" 
+                        placeholder="Write your honest feedback here..."
+                        required
+                    ></textarea>
+                </div>
+                
+                <button type="submit" class="btn-primary">Submit Feedback</button>
+            </form>
+            
+            <div id="successMessage" class="success-message" style="display: none;">
+                <div class="success-icon">✓</div>
+                <h2>Submitted Successfully!</h2>
+                <p>Your anonymous feedback has been sent.</p>
+                <button class="btn-secondary" onclick="window.location.href='index.html'">Back to Home</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+    <script>
+        initializeFeedbackForm();
+    </script>
+</body>
+</html>
